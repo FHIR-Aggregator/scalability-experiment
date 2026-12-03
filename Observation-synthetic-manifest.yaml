@@ -1,6 +1,6 @@
 "seed": 20261202
 "catalog_sha256": "f5d7afd98e238c24876f7b851b970ea35693343cf4446d80a64ae06f65336f6f"
-"output_root": "/Users/walsbr/FHIR-Aggregator/scalability-example/fhir-aggregator-public"
+"output_root": "fhir-aggregator-public"
 "compression": "gzip"
 "excluded_directories": ["IG", "PATCHES"]
 "observations_per_specimen": [10, 100, 1000]
@@ -30,98 +30,61 @@
     "planned_hits_per_tier": 348369
     "expected_hits_in_produced_files_per_tier": 3392
 "datasets":
-  "FHIRIZED-1KGENOMES":
+  "FHIRIZED-ICGC":
     "status": "complete"
-    "specimens": 3500
+    "specimens": 813
     "specimens_without_patient": 0
     "tiers":
       10:
-        "planned_observations": 35000
-        "produced_observations": 35000
-        "bytes": 2562978
-        "file": "FHIRIZED-1KGENOMES/META/Observation-Synthetic-10.ndjson.gz"
+        "planned_observations": 8130
+        "produced_observations": 8130
+        "bytes": 648448
+        "file": "FHIRIZED-ICGC/META/Observation-Synthetic-10.ndjson.gz"
+        "uncompressed_bytes": 22122698
+        "uncompressed_sha256": "3f1e87d70dd62239ad6756ba610f7315dcea05f42e83f5733f5e634212b08800"
       100:
-        "planned_observations": 350000
-        "produced_observations": 350000
-        "bytes": 25654250
-        "file": "FHIRIZED-1KGENOMES/META/Observation-Synthetic-100.ndjson.gz"
+        "planned_observations": 81300
+        "produced_observations": 81300
+        "bytes": 6012884
+        "file": "FHIRIZED-ICGC/META/Observation-Synthetic-100.ndjson.gz"
+        "uncompressed_bytes": 221362166
+        "uncompressed_sha256": "eddcc5ee5c4ae1f753bab257022fa335f44b7bf89dffeb06ef71aa48edcdb798"
       1000:
-        "planned_observations": 3500000
-        "produced_observations": 3500000
-        "bytes": 253570730
-        "file": "FHIRIZED-1KGENOMES/META/Observation-Synthetic-1000.ndjson.gz"
+        "planned_observations": 813000
+        "produced_observations": 813000
+        "bytes": 58952350
+        "file": "FHIRIZED-ICGC/META/Observation-Synthetic-1000.ndjson.gz"
+        "uncompressed_bytes": 2213753772
+        "uncompressed_sha256": "778f861293a1a914f6179c5c5f06f7e3393fc163b2275c31dadf97b0a93624cb"
     "shared_variants":
       "797":
-        "expected_hits_per_tier": 3500
+        "expected_hits_per_tier": 813
         "expected_specimen_pct": 100.0
         "expected_observation_pct_by_tier":
           10: 10.0
           100: 1.0
           1000: 0.1
       "439":
-        "expected_hits_per_tier": 2625
-        "expected_specimen_pct": 75.0
+        "expected_hits_per_tier": 610
+        "expected_specimen_pct": 75.03075
         "expected_observation_pct_by_tier":
-          10: 7.5
-          100: 0.75
-          1000: 0.075
+          10: 7.503075
+          100: 0.750308
+          1000: 0.075031
       "1620":
-        "expected_hits_per_tier": 1750
-        "expected_specimen_pct": 50.0
+        "expected_hits_per_tier": 407
+        "expected_specimen_pct": 50.061501
         "expected_observation_pct_by_tier":
-          10: 5.0
-          100: 0.5
-          1000: 0.05
+          10: 5.00615
+          100: 0.500615
+          1000: 0.050062
       "244":
-        "expected_hits_per_tier": 875
-        "expected_specimen_pct": 25.0
+        "expected_hits_per_tier": 204
+        "expected_specimen_pct": 25.092251
         "expected_observation_pct_by_tier":
-          10: 2.5
-          100: 0.25
-          1000: 0.025
-  "FHIRIZED-CDA":
-    "status": "not_requested"
-    "specimens": 742505
-    "specimens_without_patient": 0
-    "tiers":
-      10:
-        "planned_observations": 7425050
-        "produced_observations": 0
-      100:
-        "planned_observations": 74250500
-        "produced_observations": 0
-      1000:
-        "planned_observations": 742505000
-        "produced_observations": 0
-    "shared_variants":
-      "797":
-        "expected_hits_per_tier": 742505
-        "expected_specimen_pct": 100.0
-        "expected_observation_pct_by_tier":
-          10: 10.0
-          100: 1.0
-          1000: 0.1
-      "439":
-        "expected_hits_per_tier": 556879
-        "expected_specimen_pct": 75.000034
-        "expected_observation_pct_by_tier":
-          10: 7.500003
-          100: 0.75
-          1000: 0.075
-      "1620":
-        "expected_hits_per_tier": 371253
-        "expected_specimen_pct": 50.000067
-        "expected_observation_pct_by_tier":
-          10: 5.000007
-          100: 0.500001
-          1000: 0.05
-      "244":
-        "expected_hits_per_tier": 185627
-        "expected_specimen_pct": 25.000101
-        "expected_observation_pct_by_tier":
-          10: 2.50001
-          100: 0.250001
-          1000: 0.025
+          10: 2.509225
+          100: 0.250923
+          1000: 0.025092
   "FHIRIZED-CELLOSAURUS":
     "status": "complete"
     "specimens": 1717
@@ -130,18 +93,24 @@
       10:
         "planned_observations": 17170
         "produced_observations": 17170
-        "bytes": 1256147
+        "bytes": 1366855
         "file": "FHIRIZED-CELLOSAURUS/META/Observation-Synthetic-10.ndjson.gz"
+        "uncompressed_bytes": 46670586
+        "uncompressed_sha256": "1a8d613904b0dac6714d402390fa0fe3d8e4420042118b344654de10bf94f957"
       100:
         "planned_observations": 171700
         "produced_observations": 171700
-        "bytes": 12583381
+        "bytes": 12696950
         "file": "FHIRIZED-CELLOSAURUS/META/Observation-Synthetic-100.ndjson.gz"
+        "uncompressed_bytes": 466997456
+        "uncompressed_sha256": "332008d50d3bf6ef7f034068a1d2f26e8f7c1aadcbad67f067bd9053141ed550"
       1000:
         "planned_observations": 1717000
         "produced_observations": 1717000
-        "bytes": 124350653
+        "bytes": 124467274
         "file": "FHIRIZED-CELLOSAURUS/META/Observation-Synthetic-1000.ndjson.gz"
+        "uncompressed_bytes": 4670260365
+        "uncompressed_sha256": "e2f423ec99ba5d6d949dffe1bda3577e2f8b49924ef393039a63562c8c603523"
     "shared_variants":
       "797":
         "expected_hits_per_tier": 1717
@@ -171,44 +140,111 @@
           10: 2.504368
           100: 0.250437
           1000: 0.025044
-  "FHIRIZED-GDC":
-    "status": "not_requested"
-    "specimens": 593840
+  "FHIRIZED-1KGENOMES":
+    "status": "complete"
+    "specimens": 3500
     "specimens_without_patient": 0
     "tiers":
       10:
-        "planned_observations": 5938400
-        "produced_observations": 0
+        "planned_observations": 35000
+        "produced_observations": 35000
+        "bytes": 2788442
+        "file": "FHIRIZED-1KGENOMES/META/Observation-Synthetic-10.ndjson.gz"
+        "uncompressed_bytes": 95238695
+        "uncompressed_sha256": "15b924debde117aa03640f4ffd8b724b0cf583a7ebb3cd17f4a53d13402c1a7e"
       100:
-        "planned_observations": 59384000
-        "produced_observations": 0
+        "planned_observations": 350000
+        "produced_observations": 350000
+        "bytes": 25885574
+        "file": "FHIRIZED-1KGENOMES/META/Observation-Synthetic-100.ndjson.gz"
+        "uncompressed_bytes": 952974535
+        "uncompressed_sha256": "2991ceefbb6c0f476dce4b17d0c849c3e9f1c180261461828403a737a65e74ee"
       1000:
-        "planned_observations": 593840000
-        "produced_observations": 0
+        "planned_observations": 3500000
+        "produced_observations": 3500000
+        "bytes": 253811123
+        "file": "FHIRIZED-1KGENOMES/META/Observation-Synthetic-1000.ndjson.gz"
+        "uncompressed_bytes": 9530322061
+        "uncompressed_sha256": "a116b06e5fad26bac35b8e2a87425e0e08228db9786effc137efa365ccba68ec"
     "shared_variants":
       "797":
-        "expected_hits_per_tier": 593840
+        "expected_hits_per_tier": 3500
         "expected_specimen_pct": 100.0
         "expected_observation_pct_by_tier":
           10: 10.0
           100: 1.0
           1000: 0.1
       "439":
-        "expected_hits_per_tier": 445380
+        "expected_hits_per_tier": 2625
         "expected_specimen_pct": 75.0
         "expected_observation_pct_by_tier":
           10: 7.5
           100: 0.75
           1000: 0.075
       "1620":
-        "expected_hits_per_tier": 296920
+        "expected_hits_per_tier": 1750
         "expected_specimen_pct": 50.0
         "expected_observation_pct_by_tier":
           10: 5.0
           100: 0.5
           1000: 0.05
       "244":
-        "expected_hits_per_tier": 148460
+        "expected_hits_per_tier": 875
+        "expected_specimen_pct": 25.0
+        "expected_observation_pct_by_tier":
+          10: 2.5
+          100: 0.25
+          1000: 0.025
+  "FHIRIZED-HTAN":
+    "status": "complete"
+    "specimens": 7532
+    "specimens_without_patient": 0
+    "tiers":
+      10:
+        "planned_observations": 75320
+        "produced_observations": 75320
+        "bytes": 6001900
+        "file": "FHIRIZED-HTAN/META/Observation-Synthetic-10.ndjson.gz"
+        "uncompressed_bytes": 204954006
+        "uncompressed_sha256": "8b814ee4a5bbeb3634e6fedd6050daa39a209e30c980db0365cf75c8f8e71887"
+      100:
+        "planned_observations": 753200
+        "produced_observations": 753200
+        "bytes": 55713206
+        "file": "FHIRIZED-HTAN/META/Observation-Synthetic-100.ndjson.gz"
+        "uncompressed_bytes": 2050792285
+        "uncompressed_sha256": "c1ae3ff9e7b56adff4245b0d9dd4e6cd1ef15efd2c47ee9bd75f0275fd2764dc"
+      1000:
+        "planned_observations": 7532000
+        "produced_observations": 7532000
+        "bytes": 546217843
+        "file": "FHIRIZED-HTAN/META/Observation-Synthetic-1000.ndjson.gz"
+        "uncompressed_bytes": 20509222012
+        "uncompressed_sha256": "30b91504b78050b659123b8e8fff5abcb27cbc3f53457a6653feda97409136a0"
+    "shared_variants":
+      "797":
+        "expected_hits_per_tier": 7532
+        "expected_specimen_pct": 100.0
+        "expected_observation_pct_by_tier":
+          10: 10.0
+          100: 1.0
+          1000: 0.1
+      "439":
+        "expected_hits_per_tier": 5649
+        "expected_specimen_pct": 75.0
+        "expected_observation_pct_by_tier":
+          10: 7.5
+          100: 0.75
+          1000: 0.075
+      "1620":
+        "expected_hits_per_tier": 3766
+        "expected_specimen_pct": 50.0
+        "expected_observation_pct_by_tier":
+          10: 5.0
+          100: 0.5
+          1000: 0.05
+      "244":
+        "expected_hits_per_tier": 1883
         "expected_specimen_pct": 25.0
         "expected_observation_pct_by_tier":
           10: 2.5
@@ -257,114 +293,105 @@
           10: 2.500057
           100: 0.250006
           1000: 0.025001
-  "FHIRIZED-HTAN":
-    "status": "complete"
-    "specimens": 7532
+  "FHIRIZED-GDC":
+    "status": "not_requested"
+    "specimens": 593840
     "specimens_without_patient": 0
     "tiers":
       10:
-        "planned_observations": 75320
-        "produced_observations": 75320
-        "bytes": 5515738
-        "file": "FHIRIZED-HTAN/META/Observation-Synthetic-10.ndjson.gz"
+        "planned_observations": 5938400
+        "produced_observations": 0
       100:
-        "planned_observations": 753200
-        "produced_observations": 753200
-        "bytes": 55213603
-        "file": "FHIRIZED-HTAN/META/Observation-Synthetic-100.ndjson.gz"
+        "planned_observations": 59384000
+        "produced_observations": 0
       1000:
-        "planned_observations": 7532000
-        "produced_observations": 7532000
-        "bytes": 545699965
-        "file": "FHIRIZED-HTAN/META/Observation-Synthetic-1000.ndjson.gz"
+        "planned_observations": 593840000
+        "produced_observations": 0
     "shared_variants":
       "797":
-        "expected_hits_per_tier": 7532
+        "expected_hits_per_tier": 593840
         "expected_specimen_pct": 100.0
         "expected_observation_pct_by_tier":
           10: 10.0
           100: 1.0
           1000: 0.1
       "439":
-        "expected_hits_per_tier": 5649
+        "expected_hits_per_tier": 445380
         "expected_specimen_pct": 75.0
         "expected_observation_pct_by_tier":
           10: 7.5
           100: 0.75
           1000: 0.075
       "1620":
-        "expected_hits_per_tier": 3766
+        "expected_hits_per_tier": 296920
         "expected_specimen_pct": 50.0
         "expected_observation_pct_by_tier":
           10: 5.0
           100: 0.5
           1000: 0.05
       "244":
-        "expected_hits_per_tier": 1883
+        "expected_hits_per_tier": 148460
         "expected_specimen_pct": 25.0
         "expected_observation_pct_by_tier":
           10: 2.5
           100: 0.25
           1000: 0.025
-  "FHIRIZED-ICGC":
-    "status": "complete"
-    "specimens": 813
+  "FHIRIZED-CDA":
+    "status": "not_requested"
+    "specimens": 742505
     "specimens_without_patient": 0
     "tiers":
       10:
-        "planned_observations": 8130
-        "produced_observations": 8130
-        "bytes": 596572
-        "file": "FHIRIZED-ICGC/META/Observation-Synthetic-10.ndjson.gz"
+        "planned_observations": 7425050
+        "produced_observations": 0
       100:
-        "planned_observations": 81300
-        "produced_observations": 81300
-        "bytes": 5959831
-        "file": "FHIRIZED-ICGC/META/Observation-Synthetic-100.ndjson.gz"
+        "planned_observations": 74250500
+        "produced_observations": 0
       1000:
-        "planned_observations": 813000
-        "produced_observations": 813000
-        "bytes": 58897258
-        "file": "FHIRIZED-ICGC/META/Observation-Synthetic-1000.ndjson.gz"
+        "planned_observations": 742505000
+        "produced_observations": 0
     "shared_variants":
       "797":
-        "expected_hits_per_tier": 813
+        "expected_hits_per_tier": 742505
         "expected_specimen_pct": 100.0
         "expected_observation_pct_by_tier":
           10: 10.0
           100: 1.0
           1000: 0.1
       "439":
-        "expected_hits_per_tier": 610
-        "expected_specimen_pct": 75.03075
+        "expected_hits_per_tier": 556879
+        "expected_specimen_pct": 75.000034
         "expected_observation_pct_by_tier":
-          10: 7.503075
-          100: 0.750308
-          1000: 0.075031
+          10: 7.500003
+          100: 0.75
+          1000: 0.075
       "1620":
-        "expected_hits_per_tier": 407
-        "expected_specimen_pct": 50.061501
+        "expected_hits_per_tier": 371253
+        "expected_specimen_pct": 50.000067
         "expected_observation_pct_by_tier":
-          10: 5.00615
-          100: 0.500615
-          1000: 0.050062
+          10: 5.000007
+          100: 0.500001
+          1000: 0.05
       "244":
-        "expected_hits_per_tier": 204
-        "expected_specimen_pct": 25.092251
+        "expected_hits_per_tier": 185627
+        "expected_specimen_pct": 25.000101
         "expected_observation_pct_by_tier":
-          10: 2.509225
-          100: 0.250923
-          1000: 0.025092
+          10: 2.50001
+          100: 0.250001
+          1000: 0.025
 "totals_by_tier":
   10:
     "planned_observations": 13934660
     "produced_observations": 135620
-    "bytes": 9931435
+    "bytes": 10805645
+    "uncompressed_bytes": 368985985
   100:
     "planned_observations": 139346600
     "produced_observations": 1356200
-    "bytes": 99411065
+    "bytes": 100308614
+    "uncompressed_bytes": 3692126442
   1000:
     "planned_observations": 1393466000
     "produced_observations": 13562000
-    "bytes": 982518606
+    "bytes": 983448590
+    "uncompressed_bytes": 36923558210
