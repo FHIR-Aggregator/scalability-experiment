@@ -45,3 +45,6 @@ htmlcov/
 .DS_Store
 Thumbs.db
 
+
+# GDC files downloaded by server-benchmark/one_line_compare.py
+server-benchmark/downloads/
