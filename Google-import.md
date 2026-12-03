@@ -4,7 +4,7 @@ Use the same Cloud Storage bulk import workflow as the submission project. The s
 
 ## Stage and import one tier
 
-Use a dedicated R4 benchmark store and a writable Cloud Storage bucket that the Healthcare Service Agent can read. Set the variables below for that destination. Run the commands from the workspace root. The example uses the ICGC tier with 10 Observations per specimen. The [README](README.md) explains how to generate another dataset or tier.
+Use a dedicated R4 benchmark store and a writable Cloud Storage bucket that the Healthcare Service Agent can read. Set the variables below for that destination. Run the commands from the repository root. The example uses the ICGC tier with 10 Observations per specimen. The [README](README.md) explains how to generate another dataset or tier.
 
 ```bash
 set -euo pipefail
@@ -18,7 +18,7 @@ RUN_ID=icgc-10-run-01
 
 dataset=FHIRIZED-ICGC
 tier=10
-meta="scalability-example/fhir-aggregator-public/${dataset}/META"
+meta="fhir-aggregator-public/${dataset}/META"
 prefix="gs://${BUCKET}/benchmark/${RUN_ID}/${dataset}"
 observation="Observation-Synthetic-${tier}.ndjson"
 
@@ -44,7 +44,21 @@ If the matching Patient and Specimen resources are already in the benchmark stor
 
 ## Check the result
 
-Check that the Observation import operation reports the expected number of successes and zero failures. For this example the expected count is **8,130 Observations**, from 813 specimens. Then query a shared variant to check search indexing. The example below should return **813 matches** for ClinVar Variation ID `797` (APC) after indexing.
+Every expected count follows from the generator design, so each result can be checked exactly.
+
+1. **Import.** ICGC has 813 specimens and this tier has 10 Observations per specimen, so the file holds 813 × 10 = **8,130 Observations**. The import operation reports a success and a failure counter; a complete import shows **success 8,130 and failure 0**. Failures usually mean a referenced Specimen or Patient is missing from the store.
+2. **Search.** Four variants are assigned to fixed shares of specimens, one Observation per specimen: ClinVar `797` (APC) to all, `439` (BCAM) to 75%, `1620` (ACADL) to 50%, and `244` (CYB5R3) to 25%. For ICGC that is **813, 610, 407, and 204** matches. The counts are the same in every tier, because the 10 and 100 tiers are subsets of the 1,000 tier and always include these variants. The manifest lists them as `expected_hits_per_tier`.
+3. **Indexing.** The Cloud Healthcare API indexes imported resources for search asynchronously. A query run right after an import can return fewer matches; repeat it before treating a lower count as an error.
+
+`benchmark.py` checks both. It times the import, compares its success count with the manifest, and pages through every query result:
+
+```bash
+store="--project $GOOGLE_PROJECT --location $LOCATION --dataset-id $DATASET_ID --fhir-store $FHIR_STORE_ID"
+python3 benchmark.py import $store --gcs-uri "$prefix/$observation" --dataset "$dataset" --tier "$tier"
+python3 benchmark.py queries $store --dataset "$dataset" --tier "$tier"
+```
+
+To check one query by hand:
 
 ```bash
 fhir_base="https://healthcare.googleapis.com/v1/projects/${GOOGLE_PROJECT}/locations/${LOCATION}/datasets/${DATASET_ID}/fhirStores/${FHIR_STORE_ID}/fhir"
@@ -53,8 +67,7 @@ curl --fail --silent --show-error --get "$fhir_base/Observation" \
   --header "Authorization: Bearer $(gcloud auth print-access-token)" \
   --data-urlencode '_tag=http://fhir-aggregator.org/fhir/CodeSystem/benchmark|synthetic-genomics' \
   --data-urlencode 'component-code-value-concept=http://loinc.org|81252-9$http://www.ncbi.nlm.nih.gov/clinvar|797' \
-  --data-urlencode '_total=accurate' \
-  --data-urlencode '_count=1'
+  --data-urlencode '_count=1000'
 ```
 
-Compare `Bundle.total` with `expected_hits_per_tier` in the [root manifest](Observation-synthetic-manifest.yaml). For a retrieval benchmark, follow all Bundle `next` links and count the returned matches. [Google Cloud FHIR search documentation](https://docs.cloud.google.com/healthcare-api/docs/how-tos/fhir-advanced-search)
+Count the returned matches and follow every Bundle `next` link, then compare with `expected_hits_per_tier` in the [root manifest](Observation-synthetic-manifest.yaml). Do not use `Bundle.total` as the count: the Cloud Healthcare API can return an estimate, also with `_total=accurate`. [Google Cloud FHIR search documentation](https://docs.cloud.google.com/healthcare-api/docs/how-tos/fhir-advanced-search)
