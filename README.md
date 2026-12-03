@@ -55,6 +55,8 @@ Every project uses the same four shared variants. The target rates are rounded t
 
 ## Import and query one tier
 
+See the [Google import guide](Google-import.md) for commands to stage a gzip tier in Cloud Storage, import it with its reference resources, and verify the expected counts.
+
 1. Load the matching `Patient.ndjson` and `Specimen.ndjson` into an isolated R4 benchmark store.
 2. Expand one synthetic tier with `gzip -dc`. Upload the resulting NDJSON to Cloud Storage and import its exact URI with `gcloud healthcare fhir-stores import gcs` and `--content-structure=resource`. For ingestion comparisons, start each tier from the same store state. Loading overlapping tiers into the same store reuses Observation IDs and changes the workload. [Google Cloud import reference](https://docs.cloud.google.com/sdk/gcloud/reference/healthcare/fhir-stores/import/gcs)
 3. Run the same queries for each tier. Record time to first page and time to retrieve all pages separately. Follow every Bundle `next` link and compare the final match count with the manifest.
