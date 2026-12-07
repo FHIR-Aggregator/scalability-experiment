@@ -43,10 +43,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.expanduser(os.environ.get("FHIR_AGGREGATOR_DATA", "~/FHIR-AGGREGATOR-UPLOAD"))
 BASE = os.environ.get("FHIR_BASE", "https://google-fhir.fhir-aggregator.org").rstrip("/")
 PLAN = os.path.join(HERE, "plan.json")
-RESULTS = os.path.join(HERE, "results.ndjson")
+RESULTS = os.environ.get("BENCHMARK_RESULTS", os.path.join(HERE, "results.ndjson"))
 # Resource types the client's research-study-part-of GraphDefinition fetches for a study.
 STUDY_TYPES = ["ResearchSubject", "Group", "Patient", "Specimen", "Observation", "Procedure", "DocumentReference",
-               "ServiceRequest", "ImagingStudy", "Condition", "MedicationAdministration"]
+               "ServiceRequest", "ImagingStudy", "Condition", "MedicationAdministration", "Medication"]
 PART_OF = re.compile(r'part-of-study", ?"valueReference": ?\{"reference": ?"ResearchStudy/([^"]+)"')
 STUDY_REF = re.compile(r'"study": ?\{"reference": ?"ResearchStudy/([^"]+)"')
 TIMEOUT, ATTEMPTS = 300, 6
@@ -57,7 +57,7 @@ def now():
 
 
 def record(row):
-    row = {"recorded_at": now(), "host": platform.node(), "base": BASE, **row}
+    row = {"recorded_at": now(), "python": platform.python_version(), "base": BASE, **row}
     with open(RESULTS, "a") as f:
         f.write(json.dumps(row) + "\n")
     return row

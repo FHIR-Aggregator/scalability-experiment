@@ -121,11 +121,12 @@
    "source": "GDC",
    "identifier": "TCGA-MESO",
    "has_parent": true,
-   "expected_total": 16055,
+   "expected_total": 16062,
    "expected_by_type": {
     "ServiceRequest": 4969,
     "DocumentReference": 5318,
     "Specimen": 1847,
+    "Medication": 7,
     "Observation": 3151,
     "Condition": 87,
     "ResearchSubject": 87,
