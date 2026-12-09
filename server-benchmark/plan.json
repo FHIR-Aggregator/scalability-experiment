@@ -1,0 +1,386 @@
+{
+ "created_at": "2026-12-03T19:36:44+00:00",
+ "studies": [
+  {
+   "id": "2140068a-1581-5f21-8419-c0890da97414",
+   "source": "CDA",
+   "identifier": "PDC000244",
+   "has_parent": true,
+   "expected_total": 32,
+   "expected_by_type": {
+    "Specimen": 12,
+    "Observation": 12,
+    "ResearchSubject": 6,
+    "Patient": 2
+   }
+  },
+  {
+   "id": "acc9e5d5-6cf8-521f-ba55-d61ee3121a43",
+   "source": "CDA",
+   "identifier": "htan_hms",
+   "has_parent": true,
+   "expected_total": 65,
+   "expected_by_type": {
+    "Observation": 33,
+    "Condition": 16,
+    "Patient": 16
+   }
+  },
+  {
+   "id": "ef3f7cf4-ed05-5db0-a537-2986dfbbf168",
+   "source": "CDA",
+   "identifier": "cmb_lca",
+   "has_parent": true,
+   "expected_total": 125,
+   "expected_by_type": {
+    "Observation": 1,
+    "ResearchSubject": 62,
+    "Patient": 62
+   }
+  },
+  {
+   "id": "7bd633a7-1042-549a-b89a-46e4f5b5d3b9",
+   "source": "CDA",
+   "identifier": "PDC000413",
+   "has_parent": true,
+   "expected_total": 249,
+   "expected_by_type": {
+    "Observation": 114,
+    "MedicationAdministration": 25,
+    "Patient": 110
+   }
+  },
+  {
+   "id": "a3e6aa18-8abe-5105-9791-ca0bf79c1cab",
+   "source": "CDA",
+   "identifier": "PDC000448",
+   "has_parent": true,
+   "expected_total": 501,
+   "expected_by_type": {
+    "Specimen": 47,
+    "Observation": 280,
+    "MedicationAdministration": 56,
+    "Patient": 118
+   }
+  },
+  {
+   "id": "6cdb2834-a1fe-554f-be7c-2f077a8d1254",
+   "source": "CDA",
+   "identifier": "ea1141",
+   "has_parent": true,
+   "expected_total": 1001,
+   "expected_by_type": {
+    "Observation": 1,
+    "ResearchSubject": 500,
+    "Patient": 500
+   }
+  },
+  {
+   "id": "f973b951-78f9-515c-923b-a41b81ec4c52",
+   "source": "CDA",
+   "identifier": "PDC000363",
+   "has_parent": true,
+   "expected_total": 1998,
+   "expected_by_type": {
+    "Specimen": 840,
+    "Observation": 840,
+    "ResearchSubject": 212,
+    "Patient": 106
+   }
+  },
+  {
+   "id": "0666f11a-afd7-5ece-a355-e74569405b1e",
+   "source": "CDA",
+   "identifier": "tcga_ucec",
+   "has_parent": true,
+   "expected_total": 3989,
+   "expected_by_type": {
+    "Observation": 634,
+    "ResearchSubject": 1243,
+    "MedicationAdministration": 1552,
+    "Patient": 560
+   }
+  },
+  {
+   "id": "e7cf89a0-51d9-5244-a2af-d8875bf649f1",
+   "source": "CDA",
+   "identifier": "TARGET-OS",
+   "has_parent": true,
+   "expected_total": 7734,
+   "expected_by_type": {
+    "Specimen": 2921,
+    "Observation": 3321,
+    "Condition": 305,
+    "ResearchSubject": 383,
+    "MedicationAdministration": 421,
+    "Patient": 383
+   }
+  },
+  {
+   "id": "60756b2e-0277-5f64-bf3f-6953a8f770f8",
+   "source": "GDC",
+   "identifier": "TCGA-MESO",
+   "has_parent": true,
+   "expected_total": 16062,
+   "expected_by_type": {
+    "ServiceRequest": 4969,
+    "DocumentReference": 5318,
+    "Specimen": 1847,
+    "Medication": 7,
+    "Observation": 3151,
+    "Condition": 87,
+    "ResearchSubject": 87,
+    "Group": 17,
+    "MedicationAdministration": 312,
+    "ImagingStudy": 180,
+    "Patient": 87
+   }
+  },
+  {
+   "id": "d9ae3299-0e02-5d71-ba27-f4119ddc0ecc",
+   "source": "CDA",
+   "identifier": "TCGA-THCA",
+   "has_parent": true,
+   "expected_total": 31294,
+   "expected_by_type": {
+    "Specimen": 14211,
+    "Observation": 15327,
+    "Condition": 682,
+    "MedicationAdministration": 567,
+    "Patient": 507
+   }
+  },
+  {
+   "id": "c2784704-d7c4-5058-b688-9c94357be61e",
+   "source": "GDC",
+   "identifier": "REBC-THYR",
+   "has_parent": true,
+   "expected_total": 63907,
+   "expected_by_type": {
+    "ServiceRequest": 16848,
+    "DocumentReference": 16848,
+    "Specimen": 12007,
+    "Observation": 16165,
+    "Condition": 440,
+    "ResearchSubject": 449,
+    "MedicationAdministration": 24,
+    "ImagingStudy": 677,
+    "Patient": 449
+   }
+  },
+  {
+   "id": "64eafc92-6a65-5fb6-9d0e-15778b9a3bda",
+   "source": "HTAN",
+   "identifier": "HTAPP",
+   "has_parent": true,
+   "expected_total": 128756,
+   "expected_by_type": {
+    "ServiceRequest": 41639,
+    "DocumentReference": 41639,
+    "Specimen": 1097,
+    "Observation": 43766,
+    "Condition": 201,
+    "ResearchSubject": 201,
+    "MedicationAdministration": 12,
+    "Patient": 201
+   }
+  },
+  {
+   "id": "8556758d-ee9d-5adc-8c08-67f012c5fdbc",
+   "source": "GDC",
+   "identifier": "CPTAC-3",
+   "has_parent": true,
+   "expected_total": 251330,
+   "expected_by_type": {
+    "ServiceRequest": 79369,
+    "DocumentReference": 79369,
+    "Specimen": 27836,
+    "Observation": 57263,
+    "Condition": 1336,
+    "ResearchSubject": 1345,
+    "MedicationAdministration": 1035,
+    "ImagingStudy": 2432,
+    "Patient": 1345
+   }
+  },
+  {
+   "id": "febbaeba-c56e-5d4f-a0ba-969657939144",
+   "source": "GDC",
+   "identifier": "FM-AD",
+   "has_parent": true,
+   "expected_total": 413857,
+   "expected_by_type": {
+    "ServiceRequest": 54012,
+    "DocumentReference": 54096,
+    "Specimen": 89919,
+    "Observation": 143831,
+    "Condition": 18004,
+    "ResearchSubject": 18004,
+    "Group": 84,
+    "ImagingStudy": 17903,
+    "Patient": 18004
+   }
+  }
+ ],
+ "patients": [
+  {
+   "patient": "Patient/000477d5-078d-5e16-bc0c-e70ff2255b1e",
+   "specimens": 4,
+   "roots": [
+    "9fb3ea94-fc46-50c4-b1f0-2e678573075f"
+   ],
+   "levels": 4
+  },
+  {
+   "patient": "Patient/121d264b-1ceb-52d2-b675-5b030261246c",
+   "specimens": 6,
+   "roots": [
+    "bb7b69c6-8e49-51f8-a195-c7188958bdbd"
+   ],
+   "levels": 4
+  },
+  {
+   "patient": "Patient/0005b91d-6277-5d44-8303-9a9cb77211d4",
+   "specimens": 8,
+   "roots": [
+    "637510dc-d931-5981-b47f-cc3255f67a44",
+    "c4f5fe65-4167-5b53-9c7a-a8a190330dbe"
+   ],
+   "levels": 4
+  },
+  {
+   "patient": "Patient/005c40c0-6ba5-589c-873e-74ea381d2a21",
+   "specimens": 12,
+   "roots": [
+    "6179745d-6046-5f06-930c-922707aacac2",
+    "acffe21a-9029-5060-9352-5345a88fd038",
+    "c22cd9d2-1119-52c6-964e-6819355e887f"
+   ],
+   "levels": 4
+  },
+  {
+   "patient": "Patient/0009d7fb-efc9-548a-9016-eea9c9e574f4",
+   "specimens": 16,
+   "roots": [
+    "1079608b-b5da-588c-a9e7-8558e99673ce",
+    "3c136dc0-1de2-5219-ac82-73ab7dfaa894",
+    "8f2fff97-0a08-5ab7-99ac-3324146c42ec"
+   ],
+   "levels": 4
+  },
+  {
+   "patient": "Patient/0009406a-3554-59d8-92da-c917f66246c6",
+   "specimens": 24,
+   "roots": [
+    "161fc67d-ff33-5551-8ba4-4a859de7ac7d",
+    "3da34841-7f0c-5331-8392-0060b78714bc",
+    "f03c97fb-effd-52fc-aa9b-20f8b63faac2"
+   ],
+   "levels": 4
+  },
+  {
+   "patient": "Patient/0183dd36-d328-5152-9b55-9fc43267b207",
+   "specimens": 32,
+   "roots": [
+    "1e352118-516e-5900-a048-660bf735285e",
+    "4eb15b33-1d04-5c78-bd11-64f384c4cdab",
+    "89b93ac8-0420-5652-a3d7-202891616b02"
+   ],
+   "levels": 4
+  },
+  {
+   "patient": "Patient/07410eae-9350-50ad-9bf2-ef2a6d614b5f",
+   "specimens": 48,
+   "roots": [
+    "0af7e62c-3098-5d2b-8cb2-dd76b0cf28cf",
+    "125c8d90-9901-5e30-af99-e8ca677e1eaa",
+    "297aad67-a12b-54b9-af0a-2afb1c51f65a",
+    "4b1d3ce1-d6ff-5e82-ac7f-5df31f5c762b",
+    "a1a27f90-58dc-51ea-9d4d-1d335f3db3d1",
+    "aeb61fc2-4d62-57ba-a833-41e376a7c750",
+    "b055c567-e3ca-5f87-bf87-e361f9afa233",
+    "b5c76baf-b73d-5b1c-8dbc-0a7400f45113",
+    "d9aca6b4-c6c2-57d0-98ac-6ab093eadffa",
+    "f2f361a2-2926-5c92-ad61-cce455bd8753",
+    "f523d7f5-137b-55bc-9467-3ad6f3e9ae58",
+    "fd0d9f6b-0354-53aa-bbfa-8d42e20d0512"
+   ],
+   "levels": 4
+  },
+  {
+   "patient": "Patient/36f73da8-e9b1-58a7-83de-d7cc4772ac2a",
+   "specimens": 64,
+   "roots": [
+    "0a956e12-7975-597d-bd3f-33766436e176",
+    "336d2933-e728-591d-80b7-3e8ce803e38a",
+    "634156c0-12d8-5b23-be99-cb8915b525a3"
+   ],
+   "levels": 4
+  },
+  {
+   "patient": "Patient/e20f99fd-fcd3-5a9c-b41f-950ca0d8a7bf",
+   "specimens": 96,
+   "roots": [
+    "020e1873-80b1-57b8-bd2b-cb333fd0397f",
+    "040e0302-a7e4-5c4c-9dd8-ae9ca9a99e76",
+    "195cff7b-f9e9-5b6e-9fa6-da026d386a52",
+    "201ea3b4-1bcc-5c26-86f7-376ec9c28d77",
+    "28482efc-a433-5fb1-b165-ec3fa321918d",
+    "3aa43c54-f973-598c-8539-7a46eb98c690",
+    "5458235c-7e8a-5b1d-a98c-33f882c291bb",
+    "69b05d70-3512-5755-9aee-ac5ce544b395",
+    "6c3c7ae4-3770-5942-8968-9404f419b884",
+    "6c8a363f-6451-5b6b-8409-edd13999eec9",
+    "8f07c05a-43c9-58ff-95b7-05e078b6a156",
+    "a1aa4932-3466-5daa-9498-ecbea6983a82",
+    "bce63c06-6cad-563a-baf6-ea89fd0b9187",
+    "bdeca358-f1d3-58d6-837a-dafcaeb3fd72",
+    "c0548eee-c003-5f02-b5fa-b417b62a4e21",
+    "c1420437-7296-5595-9fd2-9692568fc172",
+    "d4438b45-5b2c-5041-94f8-c1f290c62d0d",
+    "e9cc769f-5fba-5624-9114-a60bafedcaee"
+   ],
+   "levels": 4
+  },
+  {
+   "patient": "Patient/ed9c75e7-2bbb-5691-a7ce-ed2dc09abc44",
+   "specimens": 125,
+   "roots": [
+    "055b1fac-cb23-51cd-bd72-9714df30dd38",
+    "08d184c9-a3f0-5c1b-aa37-d900e333ba65",
+    "0f5c2237-6d15-5e85-aa64-f8bb0c1cbf22",
+    "13793b59-f243-55f1-95a8-50653c2bf642",
+    "2104b97d-62f6-593a-9232-e61f806cc6cd",
+    "2bc8e27f-4b54-5d00-96ce-ab231829d880",
+    "31c6edb7-806f-5fee-adae-f57cc6e71f46",
+    "7111f4b8-9dc3-5174-b30a-bebf98874265",
+    "7b1500a9-c47f-5944-9d07-cc0efd7110e3",
+    "8e28e5f5-af8c-5b1e-b47c-5f7b5ab5dacd",
+    "9085fd2d-e2ff-5f9e-8a77-7fbc4e36f86b",
+    "93ccd697-87be-5476-94d9-bda2fe869bd9",
+    "95dec32d-526e-54da-8c24-1fd61ee1b312",
+    "9c7a33ee-cdb3-54fb-bac0-9b301a74309f",
+    "a0af478d-1075-5416-99a1-d26fd9df3834",
+    "b8c8aadf-7202-5592-9c5d-baa34651536d",
+    "bb293d8d-b876-5722-b240-1b3faba9786f",
+    "d9aaf521-9125-562a-91f9-fb5798941e44",
+    "dd57351d-f8d1-52af-a546-838e5b02ab49",
+    "dfb57da4-e60e-5b01-b526-dad4723030bf",
+    "ec7cadc6-b1d1-57ec-94b3-7f95033f9534",
+    "f1bd84ff-2c2e-5d76-b659-e2b2e1925a31",
+    "fd49a7eb-cfeb-5711-9a0a-128159da5763"
+   ],
+   "levels": 4
+  },
+  {
+   "patient": "Patient/fcb9a8b4-d1fb-5cfa-9d93-3cacde5de504",
+   "specimens": 154,
+   "roots": [
+    "0a5d4426-7210-54d5-8d86-56f53962e084",
+    "0f489bd6-4f07-50f9-a7b1-efed492cb3d6",
+    "e4152d4f-3ae1-5240-ac15-37027a22b39a"
+   ],
+   "levels": 4
+  }
+ ]
+}

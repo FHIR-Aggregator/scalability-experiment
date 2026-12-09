@@ -163,25 +163,31 @@ def generate(dataset, specimens, catalog, output, seed):
     def compress_member(start):
         compressors = [zlib.compressobj(GZIP_LEVEL, wbits=31) for _ in TIERS]
         members = [bytearray() for _ in TIERS]
+        raw_blocks = [[] for _ in TIERS]
         for rank in range(start, min(start + SPECIMENS_PER_MEMBER, len(specimens))):
             rows = specimen_lines(rank, *specimens[rank])
-            for member, compressor, tier in zip(members, compressors, TIERS):
-                member.extend(compressor.compress(b"".join(rows[:tier])))
+            for index, (member, compressor, tier) in enumerate(zip(members, compressors, TIERS)):
+                block = b"".join(rows[:tier])
+                raw_blocks[index].append(block)
+                member.extend(compressor.compress(block))
         for member, compressor in zip(members, compressors):
             member.extend(compressor.flush())
-        return members
+        return members, raw_blocks
 
     # shortcut: estimate from two gzip members and handle ENOSPC during writing.
     batch = SPECIMENS_PER_MEMBER * 2
     starts = range(0, len(specimens), SPECIMENS_PER_MEMBER)
     sample = [compress_member(start) for start in starts[:2]]
-    sample_bytes = sum(len(member) for group in sample for member in group)
+    sample_bytes = sum(len(member) for group, _ in sample for member in group)
     estimated_bytes = sample_bytes * len(specimens) / min(batch, len(specimens)) * 1.05
     output.mkdir(parents=True, exist_ok=True)
     if shutil.disk_usage(output).free < estimated_bytes:
         raise OSError(errno.ENOSPC, f"Output generation needs about {estimated_bytes / 1024**3:.1f} GiB free including a margin", str(output))
 
     paths = [output / tier_filename(tier) for tier in TIERS]
+    uncompressed = [0 for _ in TIERS]
+    # Content digests do not depend on the zlib build, unlike compressed sizes.
+    content_digests = [hashlib.sha256() for _ in TIERS]
     temporaries = []
     try:
         with ExitStack() as stack:
@@ -190,22 +196,28 @@ def generate(dataset, specimens, catalog, output, seed):
                 temp = stack.enter_context(NamedTemporaryFile(dir=output, prefix=path.name + ".", delete=False))
                 temporaries.append(Path(temp.name))
                 files.append(temp)
-            for group in sample:
-                for file, member in zip(files, group):
+            def write(group, raw_blocks):
+                for index, (file, member) in enumerate(zip(files, group)):
                     file.write(member)
+                    for block in raw_blocks[index]:
+                        uncompressed[index] += len(block)
+                        content_digests[index].update(block)
+
+            for group, raw_blocks in sample:
+                write(group, raw_blocks)
             workers = min(8, os.cpu_count() or 1)
             with ThreadPoolExecutor(max_workers=workers) as pool:
                 for index in range(2, len(starts), workers):
                     stop = min(index + workers, len(starts))
-                    for group in pool.map(compress_member, starts[index:stop]):
-                        for file, member in zip(files, group):
-                            file.write(member)
+                    for group, raw_blocks in pool.map(compress_member, starts[index:stop]):
+                        write(group, raw_blocks)
                     if stop // 512 > index // 512:
                         print(f"{dataset}: {min(stop * SPECIMENS_PER_MEMBER, len(specimens)):,}/{len(specimens):,} specimens compressed", flush=True)
         manifest = {
             **generation_key(dataset, specimens, catalog, seed),
-            "tiers": {path.name: {"observations": len(specimens) * tier, "bytes": temp.stat().st_size}
-                      for path, tier, temp in zip(paths, TIERS, temporaries)},
+            "tiers": {path.name: {"observations": len(specimens) * tier, "bytes": temp.stat().st_size,
+                                  "uncompressed_bytes": raw, "uncompressed_sha256": content.hexdigest()}
+                      for path, tier, temp, raw, content in zip(paths, TIERS, temporaries, uncompressed, content_digests)},
             "shared_variants": [{**variants[i], "observations_per_tier": shared_hits(len(specimens), SHARED_QUARTILES[i])} for i in shared],
         }
         with NamedTemporaryFile(dir=output, prefix=DATASET_MANIFEST + ".", delete=False) as file:
@@ -225,6 +237,7 @@ def existing_generation(output, key):
         manifest = json.loads((output / DATASET_MANIFEST).read_text(encoding="utf-8"))
         if all(manifest[k] == v for k, v in key.items()) and all(
             manifest["tiers"][name]["observations"] == key["specimens"] * tier
+            and "uncompressed_sha256" in manifest["tiers"][name]
             and (output / name).stat().st_size == manifest["tiers"][name]["bytes"]
             for tier in TIERS for name in (tier_filename(tier),)
         ):
@@ -232,6 +245,15 @@ def existing_generation(output, key):
     except (OSError, ValueError, KeyError):
         pass
     return None
+
+
+def display_path(path):
+    """Path relative to the repository when it is inside it, so manifests are portable."""
+    resolved = path.resolve()
+    try:
+        return str(resolved.relative_to(ROOT))
+    except ValueError:
+        return str(resolved)
 
 
 def write_yaml(path, report):
@@ -267,7 +289,7 @@ def run_project(export, output_root, manifest_path, catalog, seed, selected=None
 
     common = catalog["variants"][:len(SHARED_QUARTILES)]
     report = {
-        "seed": seed, "catalog_sha256": digest(catalog), "output_root": str(output_root.resolve()),
+        "seed": seed, "catalog_sha256": digest(catalog), "output_root": display_path(output_root),
         "compression": "gzip",
         "excluded_directories": EXCLUDED, "observations_per_specimen": TIERS,
         "shared_variants": {
@@ -305,6 +327,9 @@ def run_project(export, output_root, manifest_path, catalog, seed, selected=None
                     stats = manifest["tiers"][name]
                     entry["tiers"][tier].update(produced_observations=stats["observations"], bytes=stats["bytes"],
                                                 file=str(Path(dataset) / "META" / name))
+                    for field in ("uncompressed_bytes", "uncompressed_sha256"):
+                        if field in stats:
+                            entry["tiers"][tier][field] = stats[field]
             else:
                 entry["status"] = "not_requested"
         except (OSError, ValueError) as error:
@@ -318,7 +343,7 @@ def run_project(export, output_root, manifest_path, catalog, seed, selected=None
     report["totals_by_tier"] = {
         tier: {
             field: sum(entry.get("tiers", {}).get(tier, {}).get(field, 0) for entry in report["datasets"].values())
-            for field in ("planned_observations", "produced_observations", "bytes")
+            for field in ("planned_observations", "produced_observations", "bytes", "uncompressed_bytes")
         } for tier in TIERS
     }
     datasets_with_counts = [entry for entry in report["datasets"].values() if "shared_variants" in entry]

@@ -1,0 +1,1068 @@
+{
+ "tumor": "TCGA-W7-A93O-01A (TCGA-CHOL, WXS)",
+ "maf": {
+  "file_id": "d8b95f89-437a-47a3-910e-578a681b43ce",
+  "file_name": "81a2b4f4-03a7-4a04-8a70-d890d2e3c68d.wxs.aliquot_ensemble_masked.maf.gz",
+  "access": "open",
+  "rows": 116,
+  "columns": 140
+ },
+ "fhir": {
+  "server": "https://google-fhir.fhir-aggregator.org",
+  "patient": "Patient/642fe125-a996-590e-a261-dec7d10ee51c",
+  "observations": 116
+ },
+ "matched_1to1": 110,
+ "example_variant": {
+  "gene": "ABCA1",
+  "hgvsc": "c.5551C>T",
+  "chrom": "chr9",
+  "pos": "104793256",
+  "ref": "G",
+  "alt": "A",
+  "fhir_id": "82d2f576-7e9f-5fe5-92b6-9ffd5ef9f6af",
+  "bytes": {
+   "maf_line": 1108,
+   "vcf_site_line_derived": 41,
+   "vcf_with_tumor_normal_format_derived": 74,
+   "fhir_observation_minified": 6280,
+   "fhir_observation_minified_without_meta": 6181
+  }
+ },
+ "mean_bytes_over_matched": {
+  "maf_line": 1570,
+  "vcf_site_line_derived": 35,
+  "vcf_with_tumor_normal_format_derived": 68,
+  "fhir_observation_minified": 6259,
+  "fhir_observation_minified_without_meta": 6160
+ },
+ "median_bytes_over_matched": {
+  "maf_line": 1380.5,
+  "vcf_site_line_derived": 34.0,
+  "vcf_with_tumor_normal_format_derived": 68.0,
+  "fhir_observation_minified": 6285.0,
+  "fhir_observation_minified_without_meta": 6186.0
+ },
+ "per_variant_bytes": [
+  {
+   "gene": "ABCA1",
+   "variant_type": "SNP",
+   "maf_line": 1108,
+   "vcf_site_line_derived": 41,
+   "vcf_with_tumor_normal_format_derived": 74,
+   "fhir_observation_minified": 6280,
+   "fhir_observation_minified_without_meta": 6181
+  },
+  {
+   "gene": "ACTRT3",
+   "variant_type": "SNP",
+   "maf_line": 1203,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 68,
+   "fhir_observation_minified": 6287,
+   "fhir_observation_minified_without_meta": 6188
+  },
+  {
+   "gene": "AFF3",
+   "variant_type": "SNP",
+   "maf_line": 2465,
+   "vcf_site_line_derived": 30,
+   "vcf_with_tumor_normal_format_derived": 62,
+   "fhir_observation_minified": 6131,
+   "fhir_observation_minified_without_meta": 6032
+  },
+  {
+   "gene": "AHNAK",
+   "variant_type": "SNP",
+   "maf_line": 1177,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 69,
+   "fhir_observation_minified": 6285,
+   "fhir_observation_minified_without_meta": 6186
+  },
+  {
+   "gene": "AK8",
+   "variant_type": "SNP",
+   "maf_line": 1297,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 67,
+   "fhir_observation_minified": 6285,
+   "fhir_observation_minified_without_meta": 6186
+  },
+  {
+   "gene": "ANKRD1",
+   "variant_type": "SNP",
+   "maf_line": 1115,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 67,
+   "fhir_observation_minified": 6286,
+   "fhir_observation_minified_without_meta": 6187
+  },
+  {
+   "gene": "APEX2",
+   "variant_type": "SNP",
+   "maf_line": 1382,
+   "vcf_site_line_derived": 40,
+   "vcf_with_tumor_normal_format_derived": 76,
+   "fhir_observation_minified": 6293,
+   "fhir_observation_minified_without_meta": 6194
+  },
+  {
+   "gene": "AR",
+   "variant_type": "SNP",
+   "maf_line": 1846,
+   "vcf_site_line_derived": 33,
+   "vcf_with_tumor_normal_format_derived": 65,
+   "fhir_observation_minified": 6277,
+   "fhir_observation_minified_without_meta": 6178
+  },
+  {
+   "gene": "ART3",
+   "variant_type": "SNP",
+   "maf_line": 2159,
+   "vcf_site_line_derived": 29,
+   "vcf_with_tumor_normal_format_derived": 62,
+   "fhir_observation_minified": 6129,
+   "fhir_observation_minified_without_meta": 6030
+  },
+  {
+   "gene": "ATP7A",
+   "variant_type": "SNP",
+   "maf_line": 1393,
+   "vcf_site_line_derived": 33,
+   "vcf_with_tumor_normal_format_derived": 68,
+   "fhir_observation_minified": 6280,
+   "fhir_observation_minified_without_meta": 6181
+  },
+  {
+   "gene": "ATXN2",
+   "variant_type": "SNP",
+   "maf_line": 2965,
+   "vcf_site_line_derived": 42,
+   "vcf_with_tumor_normal_format_derived": 76,
+   "fhir_observation_minified": 6293,
+   "fhir_observation_minified_without_meta": 6194
+  },
+  {
+   "gene": "CACNA1G",
+   "variant_type": "SNP",
+   "maf_line": 3657,
+   "vcf_site_line_derived": 40,
+   "vcf_with_tumor_normal_format_derived": 73,
+   "fhir_observation_minified": 6293,
+   "fhir_observation_minified_without_meta": 6194
+  },
+  {
+   "gene": "CD2AP",
+   "variant_type": "SNP",
+   "maf_line": 945,
+   "vcf_site_line_derived": 33,
+   "vcf_with_tumor_normal_format_derived": 69,
+   "fhir_observation_minified": 6286,
+   "fhir_observation_minified_without_meta": 6187
+  },
+  {
+   "gene": "CDH12",
+   "variant_type": "SNP",
+   "maf_line": 1637,
+   "vcf_site_line_derived": 33,
+   "vcf_with_tumor_normal_format_derived": 69,
+   "fhir_observation_minified": 6282,
+   "fhir_observation_minified_without_meta": 6183
+  },
+  {
+   "gene": "CFAP20DC",
+   "variant_type": "SNP",
+   "maf_line": 1815,
+   "vcf_site_line_derived": 33,
+   "vcf_with_tumor_normal_format_derived": 66,
+   "fhir_observation_minified": 6288,
+   "fhir_observation_minified_without_meta": 6189
+  },
+  {
+   "gene": "CFAP61",
+   "variant_type": "SNP",
+   "maf_line": 1231,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 70,
+   "fhir_observation_minified": 6286,
+   "fhir_observation_minified_without_meta": 6187
+  },
+  {
+   "gene": "CHD5",
+   "variant_type": "SNP",
+   "maf_line": 1238,
+   "vcf_site_line_derived": 32,
+   "vcf_with_tumor_normal_format_derived": 66,
+   "fhir_observation_minified": 6283,
+   "fhir_observation_minified_without_meta": 6184
+  },
+  {
+   "gene": "CLASP1",
+   "variant_type": "SNP",
+   "maf_line": 2342,
+   "vcf_site_line_derived": 40,
+   "vcf_with_tumor_normal_format_derived": 74,
+   "fhir_observation_minified": 6291,
+   "fhir_observation_minified_without_meta": 6192
+  },
+  {
+   "gene": "CLEC2B",
+   "variant_type": "SNP",
+   "maf_line": 1494,
+   "vcf_site_line_derived": 39,
+   "vcf_with_tumor_normal_format_derived": 72,
+   "fhir_observation_minified": 6290,
+   "fhir_observation_minified_without_meta": 6191
+  },
+  {
+   "gene": "COL11A1",
+   "variant_type": "SNP",
+   "maf_line": 1645,
+   "vcf_site_line_derived": 41,
+   "vcf_with_tumor_normal_format_derived": 74,
+   "fhir_observation_minified": 6291,
+   "fhir_observation_minified_without_meta": 6192
+  },
+  {
+   "gene": "COL6A3",
+   "variant_type": "SNP",
+   "maf_line": 1684,
+   "vcf_site_line_derived": 40,
+   "vcf_with_tumor_normal_format_derived": 72,
+   "fhir_observation_minified": 6291,
+   "fhir_observation_minified_without_meta": 6192
+  },
+  {
+   "gene": "COPA",
+   "variant_type": "SNP",
+   "maf_line": 2060,
+   "vcf_site_line_derived": 41,
+   "vcf_with_tumor_normal_format_derived": 74,
+   "fhir_observation_minified": 6290,
+   "fhir_observation_minified_without_meta": 6191
+  },
+  {
+   "gene": "CRAT",
+   "variant_type": "SNP",
+   "maf_line": 2288,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 65,
+   "fhir_observation_minified": 6285,
+   "fhir_observation_minified_without_meta": 6186
+  },
+  {
+   "gene": "CSF2RA",
+   "variant_type": "SNP",
+   "maf_line": 2575,
+   "vcf_site_line_derived": 38,
+   "vcf_with_tumor_normal_format_derived": 72,
+   "fhir_observation_minified": 6291,
+   "fhir_observation_minified_without_meta": 6192
+  },
+  {
+   "gene": "CYP4F2",
+   "variant_type": "SNP",
+   "maf_line": 1411,
+   "vcf_site_line_derived": 40,
+   "vcf_with_tumor_normal_format_derived": 73,
+   "fhir_observation_minified": 6292,
+   "fhir_observation_minified_without_meta": 6193
+  },
+  {
+   "gene": "DCHS2",
+   "variant_type": "SNP",
+   "maf_line": 1151,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 66,
+   "fhir_observation_minified": 6302,
+   "fhir_observation_minified_without_meta": 6203
+  },
+  {
+   "gene": "DNAH5",
+   "variant_type": "SNP",
+   "maf_line": 1040,
+   "vcf_site_line_derived": 39,
+   "vcf_with_tumor_normal_format_derived": 71,
+   "fhir_observation_minified": 6290,
+   "fhir_observation_minified_without_meta": 6191
+  },
+  {
+   "gene": "DTNA",
+   "variant_type": "SNP",
+   "maf_line": 3167,
+   "vcf_site_line_derived": 30,
+   "vcf_with_tumor_normal_format_derived": 63,
+   "fhir_observation_minified": 6132,
+   "fhir_observation_minified_without_meta": 6033
+  },
+  {
+   "gene": "DYNC1LI2",
+   "variant_type": "SNP",
+   "maf_line": 2073,
+   "vcf_site_line_derived": 30,
+   "vcf_with_tumor_normal_format_derived": 63,
+   "fhir_observation_minified": 6136,
+   "fhir_observation_minified_without_meta": 6037
+  },
+  {
+   "gene": "ESCO2",
+   "variant_type": "SNP",
+   "maf_line": 1323,
+   "vcf_site_line_derived": 40,
+   "vcf_with_tumor_normal_format_derived": 74,
+   "fhir_observation_minified": 6292,
+   "fhir_observation_minified_without_meta": 6193
+  },
+  {
+   "gene": "FBXO46",
+   "variant_type": "SNP",
+   "maf_line": 1213,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 67,
+   "fhir_observation_minified": 6288,
+   "fhir_observation_minified_without_meta": 6189
+  },
+  {
+   "gene": "FCGBP",
+   "variant_type": "SNP",
+   "maf_line": 1115,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 70,
+   "fhir_observation_minified": 6284,
+   "fhir_observation_minified_without_meta": 6185
+  },
+  {
+   "gene": "FEM1B",
+   "variant_type": "SNP",
+   "maf_line": 1055,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 67,
+   "fhir_observation_minified": 6286,
+   "fhir_observation_minified_without_meta": 6187
+  },
+  {
+   "gene": "FERD3L",
+   "variant_type": "SNP",
+   "maf_line": 1025,
+   "vcf_site_line_derived": 29,
+   "vcf_with_tumor_normal_format_derived": 62,
+   "fhir_observation_minified": 6136,
+   "fhir_observation_minified_without_meta": 6037
+  },
+  {
+   "gene": "FLRT1",
+   "variant_type": "SNP",
+   "maf_line": 1384,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 66,
+   "fhir_observation_minified": 6286,
+   "fhir_observation_minified_without_meta": 6187
+  },
+  {
+   "gene": "FNDC3B",
+   "variant_type": "SNP",
+   "maf_line": 1219,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 68,
+   "fhir_observation_minified": 6285,
+   "fhir_observation_minified_without_meta": 6186
+  },
+  {
+   "gene": "FSCN1",
+   "variant_type": "SNP",
+   "maf_line": 2173,
+   "vcf_site_line_derived": 39,
+   "vcf_with_tumor_normal_format_derived": 72,
+   "fhir_observation_minified": 6290,
+   "fhir_observation_minified_without_meta": 6191
+  },
+  {
+   "gene": "FZD9",
+   "variant_type": "SNP",
+   "maf_line": 1132,
+   "vcf_site_line_derived": 29,
+   "vcf_with_tumor_normal_format_derived": 62,
+   "fhir_observation_minified": 6131,
+   "fhir_observation_minified_without_meta": 6032
+  },
+  {
+   "gene": "GABRA3",
+   "variant_type": "SNP",
+   "maf_line": 1107,
+   "vcf_site_line_derived": 30,
+   "vcf_with_tumor_normal_format_derived": 64,
+   "fhir_observation_minified": 6138,
+   "fhir_observation_minified_without_meta": 6039
+  },
+  {
+   "gene": "GLIS1",
+   "variant_type": "SNP",
+   "maf_line": 1320,
+   "vcf_site_line_derived": 39,
+   "vcf_with_tumor_normal_format_derived": 72,
+   "fhir_observation_minified": 6291,
+   "fhir_observation_minified_without_meta": 6192
+  },
+  {
+   "gene": "GNAQ",
+   "variant_type": "SNP",
+   "maf_line": 1100,
+   "vcf_site_line_derived": 33,
+   "vcf_with_tumor_normal_format_derived": 65,
+   "fhir_observation_minified": 6281,
+   "fhir_observation_minified_without_meta": 6182
+  },
+  {
+   "gene": "GRIA3",
+   "variant_type": "SNP",
+   "maf_line": 1384,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 69,
+   "fhir_observation_minified": 6282,
+   "fhir_observation_minified_without_meta": 6183
+  },
+  {
+   "gene": "H1-6",
+   "variant_type": "SNP",
+   "maf_line": 1160,
+   "vcf_site_line_derived": 39,
+   "vcf_with_tumor_normal_format_derived": 72,
+   "fhir_observation_minified": 6287,
+   "fhir_observation_minified_without_meta": 6188
+  },
+  {
+   "gene": "HOMER2",
+   "variant_type": "SNP",
+   "maf_line": 1376,
+   "vcf_site_line_derived": 41,
+   "vcf_with_tumor_normal_format_derived": 74,
+   "fhir_observation_minified": 6294,
+   "fhir_observation_minified_without_meta": 6195
+  },
+  {
+   "gene": "HTR3D",
+   "variant_type": "SNP",
+   "maf_line": 1300,
+   "vcf_site_line_derived": 40,
+   "vcf_with_tumor_normal_format_derived": 73,
+   "fhir_observation_minified": 6293,
+   "fhir_observation_minified_without_meta": 6194
+  },
+  {
+   "gene": "INTS6L",
+   "variant_type": "SNP",
+   "maf_line": 1394,
+   "vcf_site_line_derived": 30,
+   "vcf_with_tumor_normal_format_derived": 63,
+   "fhir_observation_minified": 6139,
+   "fhir_observation_minified_without_meta": 6040
+  },
+  {
+   "gene": "KCNQ2",
+   "variant_type": "SNP",
+   "maf_line": 2503,
+   "vcf_site_line_derived": 40,
+   "vcf_with_tumor_normal_format_derived": 73,
+   "fhir_observation_minified": 6289,
+   "fhir_observation_minified_without_meta": 6190
+  },
+  {
+   "gene": "KDR",
+   "variant_type": "SNP",
+   "maf_line": 2600,
+   "vcf_site_line_derived": 29,
+   "vcf_with_tumor_normal_format_derived": 62,
+   "fhir_observation_minified": 6130,
+   "fhir_observation_minified_without_meta": 6031
+  },
+  {
+   "gene": "KIF1C",
+   "variant_type": "SNP",
+   "maf_line": 991,
+   "vcf_site_line_derived": 33,
+   "vcf_with_tumor_normal_format_derived": 65,
+   "fhir_observation_minified": 6286,
+   "fhir_observation_minified_without_meta": 6187
+  },
+  {
+   "gene": "KIF26B",
+   "variant_type": "SNP",
+   "maf_line": 986,
+   "vcf_site_line_derived": 30,
+   "vcf_with_tumor_normal_format_derived": 62,
+   "fhir_observation_minified": 6130,
+   "fhir_observation_minified_without_meta": 6031
+  },
+  {
+   "gene": "KLK4",
+   "variant_type": "SNP",
+   "maf_line": 1497,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 68,
+   "fhir_observation_minified": 6277,
+   "fhir_observation_minified_without_meta": 6178
+  },
+  {
+   "gene": "LRIT2",
+   "variant_type": "SNP",
+   "maf_line": 1321,
+   "vcf_site_line_derived": 40,
+   "vcf_with_tumor_normal_format_derived": 73,
+   "fhir_observation_minified": 6292,
+   "fhir_observation_minified_without_meta": 6193
+  },
+  {
+   "gene": "LRRC1",
+   "variant_type": "SNP",
+   "maf_line": 990,
+   "vcf_site_line_derived": 33,
+   "vcf_with_tumor_normal_format_derived": 66,
+   "fhir_observation_minified": 6291,
+   "fhir_observation_minified_without_meta": 6192
+  },
+  {
+   "gene": "MAN1A2",
+   "variant_type": "SNP",
+   "maf_line": 1160,
+   "vcf_site_line_derived": 40,
+   "vcf_with_tumor_normal_format_derived": 73,
+   "fhir_observation_minified": 6285,
+   "fhir_observation_minified_without_meta": 6186
+  },
+  {
+   "gene": "MCM8",
+   "variant_type": "SNP",
+   "maf_line": 1298,
+   "vcf_site_line_derived": 33,
+   "vcf_with_tumor_normal_format_derived": 66,
+   "fhir_observation_minified": 6279,
+   "fhir_observation_minified_without_meta": 6180
+  },
+  {
+   "gene": "MED16",
+   "variant_type": "SNP",
+   "maf_line": 2231,
+   "vcf_site_line_derived": 39,
+   "vcf_with_tumor_normal_format_derived": 72,
+   "fhir_observation_minified": 6292,
+   "fhir_observation_minified_without_meta": 6193
+  },
+  {
+   "gene": "MMP2",
+   "variant_type": "SNP",
+   "maf_line": 1781,
+   "vcf_site_line_derived": 30,
+   "vcf_with_tumor_normal_format_derived": 63,
+   "fhir_observation_minified": 6132,
+   "fhir_observation_minified_without_meta": 6033
+  },
+  {
+   "gene": "MTSS1",
+   "variant_type": "SNP",
+   "maf_line": 2598,
+   "vcf_site_line_derived": 40,
+   "vcf_with_tumor_normal_format_derived": 73,
+   "fhir_observation_minified": 6287,
+   "fhir_observation_minified_without_meta": 6188
+  },
+  {
+   "gene": "MUC16",
+   "variant_type": "SNP",
+   "maf_line": 970,
+   "vcf_site_line_derived": 33,
+   "vcf_with_tumor_normal_format_derived": 65,
+   "fhir_observation_minified": 6285,
+   "fhir_observation_minified_without_meta": 6186
+  },
+  {
+   "gene": "MYH2",
+   "variant_type": "SNP",
+   "maf_line": 1446,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 67,
+   "fhir_observation_minified": 6284,
+   "fhir_observation_minified_without_meta": 6185
+  },
+  {
+   "gene": "OPHN1",
+   "variant_type": "SNP",
+   "maf_line": 1022,
+   "vcf_site_line_derived": 33,
+   "vcf_with_tumor_normal_format_derived": 69,
+   "fhir_observation_minified": 6282,
+   "fhir_observation_minified_without_meta": 6183
+  },
+  {
+   "gene": "OR2T33",
+   "variant_type": "SNP",
+   "maf_line": 1128,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 66,
+   "fhir_observation_minified": 6286,
+   "fhir_observation_minified_without_meta": 6187
+  },
+  {
+   "gene": "OSBPL11",
+   "variant_type": "SNP",
+   "maf_line": 1067,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 67,
+   "fhir_observation_minified": 6287,
+   "fhir_observation_minified_without_meta": 6188
+  },
+  {
+   "gene": "PCDHAC2",
+   "variant_type": "SNP",
+   "maf_line": 3133,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 67,
+   "fhir_observation_minified": 6285,
+   "fhir_observation_minified_without_meta": 6186
+  },
+  {
+   "gene": "PKHD1",
+   "variant_type": "SNP",
+   "maf_line": 1387,
+   "vcf_site_line_derived": 39,
+   "vcf_with_tumor_normal_format_derived": 72,
+   "fhir_observation_minified": 6288,
+   "fhir_observation_minified_without_meta": 6189
+  },
+  {
+   "gene": "PRXL2B",
+   "variant_type": "SNP",
+   "maf_line": 2720,
+   "vcf_site_line_derived": 38,
+   "vcf_with_tumor_normal_format_derived": 74,
+   "fhir_observation_minified": 6294,
+   "fhir_observation_minified_without_meta": 6195
+  },
+  {
+   "gene": "PSAT1",
+   "variant_type": "SNP",
+   "maf_line": 1068,
+   "vcf_site_line_derived": 33,
+   "vcf_with_tumor_normal_format_derived": 66,
+   "fhir_observation_minified": 6279,
+   "fhir_observation_minified_without_meta": 6180
+  },
+  {
+   "gene": "PSG5",
+   "variant_type": "SNP",
+   "maf_line": 1361,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 71,
+   "fhir_observation_minified": 6280,
+   "fhir_observation_minified_without_meta": 6181
+  },
+  {
+   "gene": "RAD54B",
+   "variant_type": "SNP",
+   "maf_line": 1479,
+   "vcf_site_line_derived": 33,
+   "vcf_with_tumor_normal_format_derived": 69,
+   "fhir_observation_minified": 6285,
+   "fhir_observation_minified_without_meta": 6186
+  },
+  {
+   "gene": "RASGRP4",
+   "variant_type": "SNP",
+   "maf_line": 2357,
+   "vcf_site_line_derived": 40,
+   "vcf_with_tumor_normal_format_derived": 74,
+   "fhir_observation_minified": 6289,
+   "fhir_observation_minified_without_meta": 6190
+  },
+  {
+   "gene": "RELN",
+   "variant_type": "SNP",
+   "maf_line": 1082,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 69,
+   "fhir_observation_minified": 6283,
+   "fhir_observation_minified_without_meta": 6184
+  },
+  {
+   "gene": "RHOBTB1",
+   "variant_type": "SNP",
+   "maf_line": 1655,
+   "vcf_site_line_derived": 40,
+   "vcf_with_tumor_normal_format_derived": 73,
+   "fhir_observation_minified": 6294,
+   "fhir_observation_minified_without_meta": 6195
+  },
+  {
+   "gene": "RSBN1L",
+   "variant_type": "SNP",
+   "maf_line": 1490,
+   "vcf_site_line_derived": 33,
+   "vcf_with_tumor_normal_format_derived": 69,
+   "fhir_observation_minified": 6286,
+   "fhir_observation_minified_without_meta": 6187
+  },
+  {
+   "gene": "SESTD1",
+   "variant_type": "SNP",
+   "maf_line": 1430,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 67,
+   "fhir_observation_minified": 6285,
+   "fhir_observation_minified_without_meta": 6186
+  },
+  {
+   "gene": "SHANK1",
+   "variant_type": "SNP",
+   "maf_line": 1563,
+   "vcf_site_line_derived": 40,
+   "vcf_with_tumor_normal_format_derived": 73,
+   "fhir_observation_minified": 6292,
+   "fhir_observation_minified_without_meta": 6193
+  },
+  {
+   "gene": "SHE",
+   "variant_type": "SNP",
+   "maf_line": 1148,
+   "vcf_site_line_derived": 40,
+   "vcf_with_tumor_normal_format_derived": 74,
+   "fhir_observation_minified": 6291,
+   "fhir_observation_minified_without_meta": 6192
+  },
+  {
+   "gene": "SLC16A7",
+   "variant_type": "SNP",
+   "maf_line": 1688,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 67,
+   "fhir_observation_minified": 6286,
+   "fhir_observation_minified_without_meta": 6187
+  },
+  {
+   "gene": "SLC28A3",
+   "variant_type": "SNP",
+   "maf_line": 1330,
+   "vcf_site_line_derived": 39,
+   "vcf_with_tumor_normal_format_derived": 73,
+   "fhir_observation_minified": 6292,
+   "fhir_observation_minified_without_meta": 6193
+  },
+  {
+   "gene": "SLCO6A1",
+   "variant_type": "SNP",
+   "maf_line": 1489,
+   "vcf_site_line_derived": 30,
+   "vcf_with_tumor_normal_format_derived": 63,
+   "fhir_observation_minified": 6139,
+   "fhir_observation_minified_without_meta": 6040
+  },
+  {
+   "gene": "SMG1",
+   "variant_type": "SNP",
+   "maf_line": 1385,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 66,
+   "fhir_observation_minified": 6284,
+   "fhir_observation_minified_without_meta": 6185
+  },
+  {
+   "gene": "SNCAIP",
+   "variant_type": "SNP",
+   "maf_line": 2525,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 67,
+   "fhir_observation_minified": 6284,
+   "fhir_observation_minified_without_meta": 6185
+  },
+  {
+   "gene": "SORCS1",
+   "variant_type": "SNP",
+   "maf_line": 1838,
+   "vcf_site_line_derived": 41,
+   "vcf_with_tumor_normal_format_derived": 74,
+   "fhir_observation_minified": 6293,
+   "fhir_observation_minified_without_meta": 6194
+  },
+  {
+   "gene": "STX1B",
+   "variant_type": "SNP",
+   "maf_line": 1463,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 66,
+   "fhir_observation_minified": 6286,
+   "fhir_observation_minified_without_meta": 6187
+  },
+  {
+   "gene": "SYCP1",
+   "variant_type": "SNP",
+   "maf_line": 1359,
+   "vcf_site_line_derived": 30,
+   "vcf_with_tumor_normal_format_derived": 63,
+   "fhir_observation_minified": 6133,
+   "fhir_observation_minified_without_meta": 6034
+  },
+  {
+   "gene": "SYT12",
+   "variant_type": "SNP",
+   "maf_line": 1372,
+   "vcf_site_line_derived": 30,
+   "vcf_with_tumor_normal_format_derived": 63,
+   "fhir_observation_minified": 6135,
+   "fhir_observation_minified_without_meta": 6036
+  },
+  {
+   "gene": "SYTL3",
+   "variant_type": "SNP",
+   "maf_line": 1241,
+   "vcf_site_line_derived": 30,
+   "vcf_with_tumor_normal_format_derived": 62,
+   "fhir_observation_minified": 6129,
+   "fhir_observation_minified_without_meta": 6030
+  },
+  {
+   "gene": "TBX10",
+   "variant_type": "SNP",
+   "maf_line": 1087,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 66,
+   "fhir_observation_minified": 6286,
+   "fhir_observation_minified_without_meta": 6187
+  },
+  {
+   "gene": "TBX5",
+   "variant_type": "SNP",
+   "maf_line": 1232,
+   "vcf_site_line_derived": 35,
+   "vcf_with_tumor_normal_format_derived": 68,
+   "fhir_observation_minified": 6283,
+   "fhir_observation_minified_without_meta": 6184
+  },
+  {
+   "gene": "TCP11L2",
+   "variant_type": "SNP",
+   "maf_line": 1034,
+   "vcf_site_line_derived": 35,
+   "vcf_with_tumor_normal_format_derived": 70,
+   "fhir_observation_minified": 6288,
+   "fhir_observation_minified_without_meta": 6189
+  },
+  {
+   "gene": "TIAF1",
+   "variant_type": "SNP",
+   "maf_line": 1729,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 67,
+   "fhir_observation_minified": 6284,
+   "fhir_observation_minified_without_meta": 6185
+  },
+  {
+   "gene": "TLN1",
+   "variant_type": "SNP",
+   "maf_line": 1303,
+   "vcf_site_line_derived": 33,
+   "vcf_with_tumor_normal_format_derived": 65,
+   "fhir_observation_minified": 6284,
+   "fhir_observation_minified_without_meta": 6185
+  },
+  {
+   "gene": "TMCO4",
+   "variant_type": "SNP",
+   "maf_line": 1199,
+   "vcf_site_line_derived": 29,
+   "vcf_with_tumor_normal_format_derived": 62,
+   "fhir_observation_minified": 6137,
+   "fhir_observation_minified_without_meta": 6038
+  },
+  {
+   "gene": "TMEM130",
+   "variant_type": "SNP",
+   "maf_line": 1564,
+   "vcf_site_line_derived": 39,
+   "vcf_with_tumor_normal_format_derived": 73,
+   "fhir_observation_minified": 6295,
+   "fhir_observation_minified_without_meta": 6196
+  },
+  {
+   "gene": "TMX2",
+   "variant_type": "SNP",
+   "maf_line": 2905,
+   "vcf_site_line_derived": 40,
+   "vcf_with_tumor_normal_format_derived": 75,
+   "fhir_observation_minified": 6292,
+   "fhir_observation_minified_without_meta": 6193
+  },
+  {
+   "gene": "TRIM15",
+   "variant_type": "SNP",
+   "maf_line": 1329,
+   "vcf_site_line_derived": 33,
+   "vcf_with_tumor_normal_format_derived": 65,
+   "fhir_observation_minified": 6285,
+   "fhir_observation_minified_without_meta": 6186
+  },
+  {
+   "gene": "TSPYL2",
+   "variant_type": "SNP",
+   "maf_line": 1373,
+   "vcf_site_line_derived": 29,
+   "vcf_with_tumor_normal_format_derived": 64,
+   "fhir_observation_minified": 6135,
+   "fhir_observation_minified_without_meta": 6036
+  },
+  {
+   "gene": "TTLL2",
+   "variant_type": "SNP",
+   "maf_line": 1342,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 67,
+   "fhir_observation_minified": 6284,
+   "fhir_observation_minified_without_meta": 6185
+  },
+  {
+   "gene": "TUBAL3",
+   "variant_type": "SNP",
+   "maf_line": 1525,
+   "vcf_site_line_derived": 39,
+   "vcf_with_tumor_normal_format_derived": 72,
+   "fhir_observation_minified": 6292,
+   "fhir_observation_minified_without_meta": 6193
+  },
+  {
+   "gene": "TULP4",
+   "variant_type": "SNP",
+   "maf_line": 1204,
+   "vcf_site_line_derived": 30,
+   "vcf_with_tumor_normal_format_derived": 62,
+   "fhir_observation_minified": 6134,
+   "fhir_observation_minified_without_meta": 6035
+  },
+  {
+   "gene": "UAP1",
+   "variant_type": "SNP",
+   "maf_line": 1508,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 67,
+   "fhir_observation_minified": 6284,
+   "fhir_observation_minified_without_meta": 6185
+  },
+  {
+   "gene": "VCX3A",
+   "variant_type": "SNP",
+   "maf_line": 1267,
+   "vcf_site_line_derived": 32,
+   "vcf_with_tumor_normal_format_derived": 68,
+   "fhir_observation_minified": 6284,
+   "fhir_observation_minified_without_meta": 6185
+  },
+  {
+   "gene": "VN1R1",
+   "variant_type": "SNP",
+   "maf_line": 1304,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 67,
+   "fhir_observation_minified": 6285,
+   "fhir_observation_minified_without_meta": 6186
+  },
+  {
+   "gene": "VPS13D",
+   "variant_type": "SNP",
+   "maf_line": 1379,
+   "vcf_site_line_derived": 39,
+   "vcf_with_tumor_normal_format_derived": 72,
+   "fhir_observation_minified": 6291,
+   "fhir_observation_minified_without_meta": 6192
+  },
+  {
+   "gene": "ZBTB3",
+   "variant_type": "SNP",
+   "maf_line": 1124,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 67,
+   "fhir_observation_minified": 6280,
+   "fhir_observation_minified_without_meta": 6181
+  },
+  {
+   "gene": "ZNF16",
+   "variant_type": "SNP",
+   "maf_line": 1531,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 69,
+   "fhir_observation_minified": 6283,
+   "fhir_observation_minified_without_meta": 6184
+  },
+  {
+   "gene": "ZNF345",
+   "variant_type": "SNP",
+   "maf_line": 2585,
+   "vcf_site_line_derived": 40,
+   "vcf_with_tumor_normal_format_derived": 73,
+   "fhir_observation_minified": 6292,
+   "fhir_observation_minified_without_meta": 6193
+  },
+  {
+   "gene": "ZNF521",
+   "variant_type": "SNP",
+   "maf_line": 1752,
+   "vcf_site_line_derived": 30,
+   "vcf_with_tumor_normal_format_derived": 63,
+   "fhir_observation_minified": 6138,
+   "fhir_observation_minified_without_meta": 6039
+  },
+  {
+   "gene": "ZNF521",
+   "variant_type": "SNP",
+   "maf_line": 1964,
+   "vcf_site_line_derived": 34,
+   "vcf_with_tumor_normal_format_derived": 67,
+   "fhir_observation_minified": 6286,
+   "fhir_observation_minified_without_meta": 6187
+  },
+  {
+   "gene": "ZNF789",
+   "variant_type": "SNP",
+   "maf_line": 1981,
+   "vcf_site_line_derived": 29,
+   "vcf_with_tumor_normal_format_derived": 62,
+   "fhir_observation_minified": 6136,
+   "fhir_observation_minified_without_meta": 6037
+  },
+  {
+   "gene": "ZXDA",
+   "variant_type": "SNP",
+   "maf_line": 1003,
+   "vcf_site_line_derived": 39,
+   "vcf_with_tumor_normal_format_derived": 71,
+   "fhir_observation_minified": 6290,
+   "fhir_observation_minified_without_meta": 6191
+  }
+ ],
+ "extrapolated_bytes": {
+  "this tumor, masked MAF": {
+   "maf_line": 182120,
+   "vcf_site_line_derived": 4060,
+   "vcf_with_tumor_normal_format_derived": 7888,
+   "fhir_observation_minified": 726044,
+   "fhir_observation_minified_without_meta": 714560
+  },
+  "1,000 variants": {
+   "maf_line": 1570000,
+   "vcf_site_line_derived": 35000,
+   "vcf_with_tumor_normal_format_derived": 68000,
+   "fhir_observation_minified": 6259000,
+   "fhir_observation_minified_without_meta": 6160000
+  },
+  "few-thousand exome (3,000)": {
+   "maf_line": 4710000,
+   "vcf_site_line_derived": 105000,
+   "vcf_with_tumor_normal_format_derived": 204000,
+   "fhir_observation_minified": 18777000,
+   "fhir_observation_minified_without_meta": 18480000
+  },
+  "TCGA-CHOL, 51 tumors x 3,000": {
+   "maf_line": 240210000,
+   "vcf_site_line_derived": 5355000,
+   "vcf_with_tumor_normal_format_derived": 10404000,
+   "fhir_observation_minified": 957627000,
+   "fhir_observation_minified_without_meta": 942480000
+  }
+ }
+}

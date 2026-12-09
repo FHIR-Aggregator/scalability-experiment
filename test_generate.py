@@ -1,4 +1,5 @@
 import gzip
+import hashlib
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -58,8 +59,11 @@ class BenchmarkTest(unittest.TestCase):
             manifest = generate("FHIRIZED-TEST", specimens, catalog, path, SEED)
             tiers = []
             for tier in TIERS:
-                with gzip.open(path / tier_filename(tier), "rt", encoding="utf-8") as file:
-                    rows = [json.loads(line) for line in file]
+                with gzip.open(path / tier_filename(tier), "rb") as file:
+                    raw = file.read()
+                self.assertEqual(manifest["tiers"][tier_filename(tier)]["uncompressed_bytes"], len(raw))
+                self.assertEqual(manifest["tiers"][tier_filename(tier)]["uncompressed_sha256"], hashlib.sha256(raw).hexdigest())
+                rows = [json.loads(line) for line in raw.decode("utf-8").splitlines()]
                 self.assertEqual(len(rows), len(specimens) * tier)
                 self.assertEqual(len({r["id"] for r in rows}), len(rows))
                 blocks = []
